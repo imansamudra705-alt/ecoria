@@ -1,0 +1,10 @@
+{
+  "name": "False positive lesson - empty room detected as waste",
+  "problem": "An empty room capture was classified as Ada Sampah because broad floor texture and lighting differences were treated as a new object.",
+  "reference": "field_empty_false_positive_1.jpg",
+  "correct_result": {
+    "deteksi_sampah": "Tidak Ada Sampah",
+    "jenis": "Kosong"
+  },
+  "rule": "Do not mark Ada Sampah from wide floor differences. Ada Sampah requires YOLO waste labels, a strong match to waste-scene memory, or a compact foreground object unlike the empty-room memory."
+}

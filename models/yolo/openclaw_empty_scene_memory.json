@@ -1,0 +1,16 @@
+{
+  "name": "Openclaw and Ecoria empty camera memory",
+  "meaning": "Camera capture showing the empty wooden floor/room scene means Tidak Ada Sampah.",
+  "references": [
+    "empty_scene_no_trash.jpg",
+    "empty_scene_no_trash_2.jpg",
+    "field_empty_room_1.jpg",
+    "field_empty_false_positive_1.jpg"
+  ],
+  "classification": {
+    "deteksi_sampah": "Tidak Ada Sampah",
+    "kategori_sampah": "Tidak Ada Sampah",
+    "not_organic_or_anorganic": true
+  },
+  "instruction": "If the camera capture matches these empty-scene references and no compact foreground object is detected, return Tidak Ada Sampah and Jenis Kosong. Broad floor texture or lighting changes are not waste."
+}

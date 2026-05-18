@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.log
+*.rar
+
+# Runtime captures and generated images
+uploads/
+
+# Local backups may contain old tokens or credentials
+backup/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

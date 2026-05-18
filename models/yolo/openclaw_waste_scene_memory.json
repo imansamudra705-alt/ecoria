@@ -1,0 +1,14 @@
+{
+  "name": "Openclaw and Ecoria waste camera memory",
+  "meaning": "Camera capture showing a small roll/object on the wooden floor means Ada Sampah.",
+  "references": [
+    "waste_scene_anorganik_1.jpg",
+    "field_waste_room_anorganik_1.jpg"
+  ],
+  "classification": {
+    "deteksi_sampah": "Ada Sampah",
+    "kategori_sampah": "Anorganik",
+    "jenis": "Anorganik"
+  },
+  "instruction": "If the camera capture matches this waste-scene reference or shows a new object on an otherwise empty floor, return Ada Sampah and analyze the type as Organik or Anorganik. This reference is Anorganik."
+}
